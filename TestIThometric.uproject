@@ -36,6 +36,10 @@
 		{
 			"Name": "MetricCube",
 			"Enabled": false
+		},
+		{
+			"Name": "Water",
+			"Enabled": true
 		}
 	],
 	"AdditionalPluginDirectories": [
